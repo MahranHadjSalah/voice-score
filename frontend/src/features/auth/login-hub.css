@@ -1,0 +1,331 @@
+/* ───── Login portal picker ───── */
+
+.hub-page {
+  --hub-blue-950: #071e46;
+  --hub-blue-900: #0b3478;
+  --hub-blue-700: #1769e8;
+  --hub-blue-600: #2b80f7;
+  --hub-line: #d8e5f5;
+  --hub-ink: #0f1f33;
+  --hub-muted: #5b6b85;
+
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(43, 128, 247, 0.16), transparent 55%),
+    radial-gradient(circle at 92% 14%, rgba(11, 52, 120, 0.18), transparent 50%),
+    linear-gradient(180deg, #f7fbff 0%, #eef5ff 100%);
+  color: var(--hub-ink);
+  font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  padding: clamp(20px, 4vw, 56px);
+  display: flex;
+  justify-content: center;
+}
+
+.hub-shell {
+  width: 100%;
+  max-width: 1240px;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 4vw, 48px);
+}
+
+/* Header */
+.hub-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hub-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--hub-ink);
+}
+
+.hub-brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0b3478, #1769e8);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(11, 52, 120, 0.28);
+}
+
+.hub-brand strong {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.hub-brand span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--hub-muted);
+  font-weight: 600;
+}
+
+.hub-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--hub-line);
+  color: var(--hub-blue-900);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.hub-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(11, 52, 120, 0.1);
+  border-color: var(--hub-blue-600);
+}
+
+/* Hero copy */
+.hub-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 720px;
+}
+
+.hub-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(11, 52, 120, 0.08);
+  color: var(--hub-blue-900);
+  font-weight: 700;
+  font-size: 0.82rem;
+  align-self: flex-start;
+}
+
+.hub-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.hub-hero p {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--hub-muted);
+  line-height: 1.55;
+  max-width: 620px;
+}
+
+/* Role grid */
+.hub-grid {
+  display: grid;
+  gap: clamp(18px, 2.2vw, 26px);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.hub-card {
+  --card-accent: #1769e8;
+  position: relative;
+  background: #fff;
+  border-radius: 22px;
+  border: 1px solid var(--hub-line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 20px 38px rgba(11, 52, 120, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px rgba(11, 52, 120, 0.18);
+  border-color: var(--card-accent);
+}
+
+.hub-card-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.hub-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.hub-card:hover .hub-card-media img {
+  transform: scale(1.04);
+}
+
+.hub-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 30, 70, 0.05) 0%, rgba(7, 30, 70, 0.65) 100%);
+}
+
+.hub-card-chip {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--card-accent);
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.01em;
+  box-shadow: 0 4px 12px rgba(7, 30, 70, 0.2);
+}
+
+.hub-card-body {
+  padding: 22px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.hub-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hub-card-title h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--hub-blue-950);
+}
+
+.hub-card-arrow {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--card-accent);
+  color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.hub-card:hover .hub-card-arrow {
+  transform: translateX(4px);
+}
+
+.hub-card-body p {
+  margin: 0;
+  color: var(--hub-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.hub-card-body ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hub-card-body li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.86rem;
+  color: var(--hub-ink);
+}
+
+.hub-card-body li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--card-accent);
+}
+
+/* Footer */
+.hub-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  justify-content: center;
+  text-align: center;
+  color: var(--hub-muted);
+  font-size: 0.9rem;
+  padding-top: 12px;
+  border-top: 1px solid var(--hub-line);
+}
+
+.hub-footer a {
+  color: var(--hub-blue-700);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hub-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ───── Role login decorations (shared with RoleLogin.js) ───── */
+
+.login-page.role-page .login-brand {
+  gap: 12px;
+}
+
+.login-brand-back {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.login-brand-back:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateX(-2px);
+}
+
+/* Use the role accent on the submit button + access chip */
+.login-page.role-page .login-submit {
+  background: linear-gradient(135deg, var(--role-accent, #1769e8), #0b3478);
+}
+
+.login-page.role-page .login-access-chip {
+  color: var(--role-accent, #1769e8);
+}
+
+@media (max-width: 720px) {
+  .hub-header { flex-direction: column; align-items: flex-start; }
+}

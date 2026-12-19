@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+
+# Python / backend
+.venv/
+backend/.venv/
+backend/uploads/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+voice-mixer/node_modules/
+frontend/build/
+frontend/build-codex/
+voice-mixer/dist/
+
+# Tauri / Rust build output
+voice-mixer/src-tauri/target/
+
+# Large local AI/STT assets
+voice-mixer/src-tauri/resources/*.bin
+voice-mixer/src-tauri/binaries/*.exe
+
+# Secrets / local env
+.env
+.env.local
+backend/.env
+voice-mixer/.env

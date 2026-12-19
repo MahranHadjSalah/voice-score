@@ -1,0 +1,5 @@
+Dataset frozen on 14/06/2026 23:28:02
+Source file: sentiment_awareness_train_raw.jsonl
+File size: 32625672 bytes
+SHA-256: 714b06181e49236e32ec6d5382a29998750c4f82937d9b8ddb150c421b941263
+Status: raw copy frozen, ready for validation

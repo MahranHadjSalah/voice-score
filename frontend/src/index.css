@@ -1,0 +1,9 @@
+@import './shared/styles/shell.css';
+@import './shared/styles/theme.css';
+@import './features/auth/auth.css';
+@import './features/admin/styles/admin.css';
+@import './features/teleoperateur/styles/user.css';
+@import './features/manager/styles/manager.css';
+@import './shared/styles/tickets.css';
+@import './features/teleoperateur/styles/teleoperateur.css';
+@import './features/marketplace/styles/marketplace.css';

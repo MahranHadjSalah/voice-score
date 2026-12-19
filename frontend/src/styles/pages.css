@@ -1,0 +1,256 @@
+.auth-page {
+  background: var(--gray-50);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 520px);
+  min-height: 100vh;
+}
+
+.auth-hero {
+  align-content: center;
+  display: grid;
+  gap: var(--space-8);
+  padding: var(--space-16);
+}
+
+.auth-hero-panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: var(--space-6);
+  max-width: 760px;
+  padding: var(--space-8);
+}
+
+.auth-title {
+  color: var(--text);
+  font-size: 44px;
+  font-weight: 850;
+  letter-spacing: 0;
+  line-height: 1.05;
+}
+
+.auth-copy {
+  color: var(--text-muted);
+  font-size: 16px;
+  max-width: 600px;
+}
+
+.auth-form-side {
+  align-content: center;
+  background: var(--white);
+  border-left: 1px solid var(--border);
+  display: grid;
+  padding: var(--space-12);
+}
+
+.auth-form {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.auth-form-head {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.auth-form-title {
+  color: var(--text);
+  font-size: 28px;
+  font-weight: 850;
+}
+
+.auth-form-copy {
+  color: var(--text-muted);
+}
+
+.role-grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.role-option {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-weight: 800;
+  min-height: 44px;
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.role-option.active {
+  background: var(--green-50);
+  border-color: var(--green-100);
+  color: var(--green-700);
+}
+
+.hero-metrics {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.mini-metric {
+  background: var(--gray-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.mini-metric strong {
+  color: var(--text);
+  display: block;
+  font-size: 24px;
+}
+
+.mini-metric span {
+  color: var(--text-soft);
+  font-weight: 700;
+}
+
+.kanban {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.kanban-column {
+  background: var(--gray-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.kanban-title {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.task-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding: var(--space-4);
+}
+
+.task-card strong {
+  color: var(--text);
+}
+
+.task-card span {
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chat-panel {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.message {
+  border-radius: var(--radius-lg);
+  max-width: 78%;
+  padding: var(--space-4);
+}
+
+.message-user {
+  background: var(--gray-900);
+  color: var(--white);
+  justify-self: end;
+}
+
+.message-agent {
+  background: var(--gray-50);
+  border: 1px solid var(--border);
+  color: var(--gray-700);
+}
+
+.market-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.operator-card {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.operator-head {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.diagram {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.diagram-step {
+  align-items: center;
+  background: var(--gray-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.diagram-index {
+  align-items: center;
+  background: var(--gray-900);
+  border-radius: 999px;
+  color: var(--white);
+  display: flex;
+  flex: 0 0 28px;
+  font-size: 12px;
+  font-weight: 850;
+  height: 28px;
+  justify-content: center;
+  width: 28px;
+}
+
+@media (max-width: 980px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-form-side {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .market-grid,
+  .kanban,
+  .hero-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .auth-hero,
+  .auth-form-side {
+    padding: var(--space-6);
+  }
+
+  .auth-title {
+    font-size: 34px;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+}

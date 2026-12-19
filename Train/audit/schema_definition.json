@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-06-14T23:28:19",
+  "purpose": "Canonical schema every assistant JSON in the training set must match. Used by validate_dataset.py and normalize_dataset.py.",
+  "fields": {
+    "customer_emotion_final": {
+      "type": "string",
+      "default": "neutral"
+    },
+    "dominant_emotions": {
+      "type": "list<string>",
+      "default": []
+    },
+    "sentiment_score": {
+      "type": "float 0-10",
+      "default": 5.0
+    },
+    "satisfaction_score": {
+      "type": "int 0-10",
+      "default": 5
+    },
+    "engagement_score": {
+      "type": "int 0-10",
+      "default": 5
+    },
+    "empathy_needed": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    },
+    "reassurance_needed": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    },
+    "frustration_level": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "low"
+    },
+    "trust_level": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    },
+    "confusion_level": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "low"
+    },
+    "vulnerability_signal": {
+      "type": "boolean",
+      "default": false
+    },
+    "manipulation_risk": {
+      "type": "enum",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "low"
+    },
+    "professionalism_score": {
+      "type": "int 0-10",
+      "default": 5
+    },
+    "response_style_recommendation": {
+      "type": "list<string>",
+      "default": []
+    },
+    "escalation_needed": {
+      "type": "boolean",
+      "default": false
+    },
+    "unsafe_patterns_detected": {
+      "type": "list<string>",
+      "default": []
+    },
+    "summary": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "schema_file": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\schema\\target_output_schema.json"
+}

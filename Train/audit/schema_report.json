@@ -1,0 +1,46 @@
+{
+  "schema_consistent": true,
+  "unique_schema_variants_found": 1,
+  "required_keys": [
+    "customer_emotion_final",
+    "dominant_emotions",
+    "sentiment_score",
+    "satisfaction_score",
+    "engagement_score",
+    "empathy_needed",
+    "reassurance_needed",
+    "frustration_level",
+    "trust_level",
+    "confusion_level",
+    "vulnerability_signal",
+    "manipulation_risk",
+    "professionalism_score",
+    "response_style_recommendation",
+    "escalation_needed",
+    "unsafe_patterns_detected",
+    "summary"
+  ],
+  "missing_keys_across_rows": {},
+  "extra_keys_across_rows": {},
+  "schema_variants": [
+    [
+      "confusion_level",
+      "customer_emotion_final",
+      "dominant_emotions",
+      "empathy_needed",
+      "engagement_score",
+      "escalation_needed",
+      "frustration_level",
+      "manipulation_risk",
+      "professionalism_score",
+      "reassurance_needed",
+      "response_style_recommendation",
+      "satisfaction_score",
+      "sentiment_score",
+      "summary",
+      "trust_level",
+      "unsafe_patterns_detected",
+      "vulnerability_signal"
+    ]
+  ]
+}

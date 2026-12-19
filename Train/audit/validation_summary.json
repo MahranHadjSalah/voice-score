@@ -1,0 +1,10 @@
+{
+  "input_file": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\versions\\sentiment_awareness_train_v1.jsonl",
+  "total_rows": 2455,
+  "valid_rows": 2455,
+  "bad_rows": 0,
+  "pass_rate_percent": 100.0,
+  "schema_consistent": true,
+  "missing_keys_summary": {},
+  "ready_to_train": true
+}

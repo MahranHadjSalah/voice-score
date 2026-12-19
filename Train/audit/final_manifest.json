@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-06-14T23:28:25",
+  "format": "OpenAI chat fine-tune (messages-only JSONL)",
+  "splits": {
+    "train": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_train.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\final\\sentiment_awareness_train_final.jsonl",
+      "rows_in": 2209,
+      "rows_out": 2209,
+      "skipped": 0,
+      "sha256": "3093919cbcdf38dc454db5da476863209e9879840af432a4094ea1b968102379",
+      "size_bytes": 28992050
+    },
+    "val": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_val.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\final\\sentiment_awareness_val_final.jsonl",
+      "rows_in": 122,
+      "rows_out": 122,
+      "skipped": 0,
+      "sha256": "385ca711fdc3d2c712128605cbbe37ca73c8ddf65a30da0f38a1144c56214915",
+      "size_bytes": 1652954
+    },
+    "test": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_test.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\final\\sentiment_awareness_test_final.jsonl",
+      "rows_in": 124,
+      "rows_out": 124,
+      "skipped": 0,
+      "sha256": "f1752c4623dd19acceea4511cfd060a5e4404a0819e63cf02d48a5eb8ece50c3",
+      "size_bytes": 1607810
+    }
+  },
+  "total_rows": 2455
+}

@@ -1,0 +1,47 @@
+{
+  "schema_enforced": [
+    "customer_emotion_final",
+    "dominant_emotions",
+    "sentiment_score",
+    "satisfaction_score",
+    "engagement_score",
+    "empathy_needed",
+    "reassurance_needed",
+    "frustration_level",
+    "trust_level",
+    "confusion_level",
+    "vulnerability_signal",
+    "manipulation_risk",
+    "professionalism_score",
+    "response_style_recommendation",
+    "escalation_needed",
+    "unsafe_patterns_detected",
+    "summary"
+  ],
+  "splits": {
+    "train": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_train.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_train.jsonl",
+      "normalized": 2209,
+      "dropped": 0,
+      "fields_fixed": 0
+    },
+    "val": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_val.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_val.jsonl",
+      "normalized": 122,
+      "dropped": 0,
+      "fields_fixed": 0
+    },
+    "test": {
+      "input": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_test.jsonl",
+      "output": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\normalized_test.jsonl",
+      "normalized": 124,
+      "dropped": 0,
+      "fields_fixed": 0
+    }
+  },
+  "total_normalized": 2455,
+  "total_dropped": 0,
+  "total_fixed": 0
+}

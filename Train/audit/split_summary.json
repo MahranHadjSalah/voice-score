@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "total_rows": 2455,
+  "train_rows": 2209,
+  "val_rows": 122,
+  "test_rows": 124,
+  "train_percent": 89.98,
+  "val_percent": 4.97,
+  "test_percent": 5.05,
+  "duplicates_found": 0,
+  "output_files": {
+    "train": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_train.jsonl",
+    "val": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_val.jsonl",
+    "test": "C:\\Users\\pc\\Desktop\\fulldev\\ai-voice\\Train\\Data\\splits\\sentiment_awareness_test.jsonl"
+  }
+}
